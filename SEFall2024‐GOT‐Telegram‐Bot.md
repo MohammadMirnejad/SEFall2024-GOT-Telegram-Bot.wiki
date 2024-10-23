@@ -65,6 +65,10 @@ Run the bot:
 The rest interactions are available through buttons only.
 
 ## Data Structure
+
+### CSV Files Changes
+> **Important**: The CSV files used in this project have been modified from their original versions. These modifications affect the data structure. I filled empty cells with 'none' string.
+
 * battles.csv
 > Contains battle information
 >> Key columns: name, year, attacker_king, defender_king, etc.
