@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 This is a simple telegram bot that provides information about Game of Thrones battles, characters, and deaths using CSV data files. You can find the original csv files [HERE](https://www.kaggle.com/datasets/mylesoneill/game-of-thrones).
 
 # Table of Contents
