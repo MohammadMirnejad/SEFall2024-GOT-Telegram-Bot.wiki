@@ -42,6 +42,7 @@ tzdata==2024.2
 ## Configuration
 
 * Replace the token in MainScript.py:
+
 ``` application = ApplicationBuilder().token('YOUR_BOT_TOKEN').build()```
 
 ## Environment Setup
