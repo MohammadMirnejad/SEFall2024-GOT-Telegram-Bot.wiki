@@ -7,8 +7,7 @@ This is a simple telegram bot that provides information about Game of Thrones ba
 * [Usage](https://github.com/LRCdevamp/SEFall2024-GOT-Telegram-Bot/wiki/Home/_edit#usage)
 * [Data Structure](https://github.com/LRCdevamp/SEFall2024-GOT-Telegram-Bot/wiki/Home/_edit#data-structure)
 * [Function Reference](https://github.com/LRCdevamp/SEFall2024-GOT-Telegram-Bot/wiki/Home/_edit#function-reference)
-* [Examples](https://github.com/LRCdevamp/SEFall2024-GOT-Telegram-Bot/wiki/Home/_edit#examples)
-* [Troubleshooting](https://github.com/LRCdevamp/SEFall2024-GOT-Telegram-Bot/wiki/Home/_edit#troubleshooting)
+
 
 ## Installation
 ### Prerequisites
